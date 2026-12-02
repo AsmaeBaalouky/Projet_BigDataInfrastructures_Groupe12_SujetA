@@ -1,6 +1,6 @@
 # Projet final Big Data Infrastructures : Groupe 12, Sujet A
 
-Membres du groupe : Asmae Baalouky, (prénom nom)
+Membres du groupe : Asmae Baalouky, Samir Mounaddam
 
 ## Question à laquelle le pipeline répond
 
